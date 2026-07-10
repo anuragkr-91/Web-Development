@@ -1,0 +1,237 @@
+<!--Here's the corrected full HTML code with the bug fixed:-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feedback Survey</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>Feedback Survey</h1>
+      <p>Help us improve your experience</p>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+      <!-- Form -->
+      <section class="form-section">
+        <form>
+          <!-- Personal Info -->
+          <fieldset>
+            <legend>Personal Information</legend>
+
+            <div class="form-control">
+              <label for="name">Full Name *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your full name"
+                required
+              />
+            </div>
+
+            <div class="form-control">
+              <label for="email">Email Address *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+            </div>
+          </fieldset>
+
+          <!-- Academic Info -->
+          <fieldset>
+            <legend>Academic Details</legend>
+
+            <div class="form-control">
+              <p>Select your year *</p>
+
+              <label>
+                <input type="radio" name="year" value="1st" required /> 1st Year
+              </label>
+              <label>
+                <input type="radio" name="year" value="2nd" required /> 2nd Year
+              </label>
+              <label>
+                <input type="radio" name="year" value="3rd" required /> 3rd Year
+              </label>
+              <label>
+                <input type="radio" name="year" value="4th" required /> 4th Year
+              </label>
+            </div>
+            <br />
+
+            <div class="form-control">
+              <label for="referral">Specialization *</label>
+              <select id="referral" name="referral" required>
+                <option value="" disabled selected>Select an option</option>
+                <option>AI & ML</option>
+                <option>Web Development</option>
+                <option>Data Science</option>
+                <option>None</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <!-- Skills -->
+          <fieldset>
+            <legend>Skills</legend>
+
+            <div class="form-control">
+              <p>Rate your programming skills *</p>
+
+              <div class="rating">
+                <input
+                  type="radio"
+                  id="prog_r1"
+                  name="prog_rating"
+                  value="1"
+                  required
+                />
+                <label for="prog_r1">1</label>
+
+                <input type="radio" id="prog_r2" name="prog_rating" value="2" />
+                <label for="prog_r2">2</label>
+
+                <input type="radio" id="prog_r3" name="prog_rating" value="3" />
+                <label for="prog_r3">3</label>
+
+                <input type="radio" id="prog_r4" name="prog_rating" value="4" />
+                <label for="prog_r4">4</label>
+
+                <input type="radio" id="prog_r5" name="prog_rating" value="5" />
+                <label for="prog_r5">5</label>
+              </div>
+            </div>
+
+            <p>Which programming languages do you know? (Select all)</p>
+
+            <label> <input type="checkbox" name="lang[]" value="C" /> C </label>
+            <br />
+
+            <label>
+              <input type="checkbox" name="lang[]" value="C++" /> C++
+            </label>
+            <br />
+
+            <label>
+              <input type="checkbox" name="lang[]" value="Java" /> Java
+            </label>
+            <br />
+
+            <label>
+              <input type="checkbox" name="lang[]" value="Python" /> Python
+            </label>
+            <br />
+
+            <label>
+              <input type="checkbox" name="lang[]" value="JavaScript" />
+              JavaScript
+            </label>
+          </fieldset>
+
+          <!-- Learning Resources -->
+          <fieldset>
+            <legend>Learning Resources</legend>
+
+            <div class="form-control">
+              <p>What resources do you use for learning?</p>
+              <input type="checkbox" name="resource[]" value="YouTube" />YouTube
+              <br />
+              <input
+                type="checkbox"
+                name="resource[]"
+                value="Online Courses"
+              />Online Courses <br />
+              <input type="checkbox" name="resource[]" value="Books" />Books
+              <br />
+              <input
+                type="checkbox"
+                name="resource[]"
+                value="College Lectures"
+              />College Lectures
+            </div>
+
+            <div class="form-control">
+              <p>How satisfied are you with your college curriculum? *</p>
+              <div class="rating">
+                <input
+                  type="radio"
+                  id="curr_r1"
+                  name="curriculum_rating"
+                  value="1"
+                  required
+                />
+                <label for="curr_r1">1</label>
+
+                <input
+                  type="radio"
+                  id="curr_r2"
+                  name="curriculum_rating"
+                  value="2"
+                />
+                <label for="curr_r2">2</label>
+
+                <input
+                  type="radio"
+                  id="curr_r3"
+                  name="curriculum_rating"
+                  value="3"
+                />
+                <label for="curr_r3">3</label>
+
+                <input
+                  type="radio"
+                  id="curr_r4"
+                  name="curriculum_rating"
+                  value="4"
+                />
+                <label for="curr_r4">4</label>
+
+                <input
+                  type="radio"
+                  id="curr_r5"
+                  name="curriculum_rating"
+                  value="5"
+                />
+                <label for="curr_r5">5</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <!-- Feedback -->
+          <fieldset>
+            <legend>Feedback</legend>
+            <div class="form-control">
+              <p class="feedback-question">
+                What improvements would you suggest for your course?
+              </p>
+              <textarea
+                id="feedback"
+                name="feedback"
+                rows="5"
+                cols="40"
+                placeholder="Write your suggestions here..."
+                required
+              ></textarea>
+            </div>
+          </fieldset>
+
+          <!-- Submit -->
+          <div class="submit-section">
+            <button type="submit">Submit Feedback</button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
