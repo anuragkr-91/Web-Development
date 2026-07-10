@@ -1,0 +1,58 @@
+ <section id="gallery-section">
+      <div class="slideshow">
+        <div class="slide">
+          <figure class="gallery-item1">
+            <img src="Atal1.jpg" alt="Bharat Ratna Shri Atal Bihari Vajpayee" />
+            <figcaption>
+              Bharat Ratna Shri Atal Bihari Vajpayee, Former Prime Minister of
+              the Republic of India
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="slide">
+          <figure class="gallery-item">
+            <img src="Atal2.jpg" alt="Vajpayee addressing a political rally" />
+            <figcaption>
+              Atalji addressing a political rally with Kaushalji in 1977.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="slide">
+          <figure>
+            <img src="Atal3.png" alt="Taken after the Kargil War" />
+            <figcaption>
+              Prime Minister Vajpayee with Indian troops and other dignitaries
+              at Kargil after the war in 1999.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="slide">
+          <figure>
+            <img
+              src="Atal4.jpg"
+              alt="Vajpayee meeting US President Bill Clinton"
+            />
+            <figcaption>
+              President Bill Clinton and Prime Minister Atal Bihari Vajpayee
+              shake hands at Hyderabad House, New Delhi on 21 March 2000.
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="slide">
+          <figure>
+            <img
+              src="Atal5.jpg"
+              alt="Vajpayee with Russian President Vladimir Putin"
+            />
+            <figcaption>
+              Grand Kremlin Palace, Moscow. With Prime Minister Atal Bihari
+              Vajpayee of India on 6 November 2001.
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
