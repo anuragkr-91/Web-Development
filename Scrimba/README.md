@@ -2,7 +2,7 @@
 
 A personal resume website built using **HTML5 and CSS3** to showcase personal information, technical skills, education, and professional experience.
 
-## 🔗 Repository URL
+## 🔗 Project URL
 
 **GitHub Repository:** https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba
 
