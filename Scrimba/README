@@ -1,1 +1,75 @@
+# Personal Resume Website
 
+A personal resume webpage built using **HTML5 and CSS3**.
+
+## 🌐 Project Links
+
+- **GitHub Repository:** [Web Development – Scrimba](https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba)
+- **Project Page:** [View Live Project](https://anuragkr-91.github.io/Web-Development/Scrimba/)
+
+## 📌 Features
+
+- Personal information and contact details
+- Technical skills
+- Education details
+- Professional work experience
+- LinkedIn and GitHub profile links
+- Responsive-friendly layout using CSS Flexbox
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+
+## 📂 Project Structure
+
+```text
+resume-project/
+├── index.html
+└── README.md
+```
+
+## 🚀 How to Run the Project
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/anuragkr-91/Web-Development.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd Web-Development/Scrimba
+```
+
+3. Open `index.html` in your browser.
+
+### Using VS Code
+
+1. Open the project folder in Visual Studio Code.
+2. Install the Live Server extension.
+3. Right-click `index.html`.
+4. Select **Open with Live Server**.
+
+## ✏️ Customization
+
+Edit `index.html` to update:
+
+- Name and contact information
+- Technical skills
+- Education
+- Work experience
+- Social media links
+- Colors and styling
+
+## 👨‍💻 Author
+
+**Anurag Kumar**
+
+- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yourname)
+- GitHub: [GitHub Profile](https://github.com/anuragkr-91)
+
+---
+
+⭐ If you like this project, consider giving it a star!
