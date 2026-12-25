@@ -4,17 +4,22 @@ A personal resume webpage built using **HTML5 and CSS3**.
 
 ## 🌐 Project Links
 
+- **Live Project (Netlify):** [View Website](https://cute-mousse-04bb76.netlify.app/)
 - **GitHub Repository:** [Web Development – Scrimba](https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba)
-- **Project Page:** [View Live Project](https://anuragkr-91.github.io/Web-Development/Scrimba/)
+- **GitHub Pages:** [View Project](https://anuragkr-91.github.io/Web-Development/Scrimba/)
 
-## 📌 Features
+## 📸 Screenshot
+
+![Personal Resume Website](screenshot.png)
+
+## ✨ Features
 
 - Personal information and contact details
 - Technical skills
 - Education details
 - Professional work experience
 - LinkedIn and GitHub profile links
-- Responsive-friendly layout using CSS Flexbox
+- Centered layout using CSS Flexbox
 
 ## 🛠️ Technologies Used
 
@@ -24,51 +29,47 @@ A personal resume webpage built using **HTML5 and CSS3**.
 ## 📂 Project Structure
 
 ```text
-resume-project/
+Scrimba/
 ├── index.html
+├── screenshot.png
 └── README.md
 ```
 
 ## 🚀 How to Run the Project
 
-1. Clone the repository:
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/anuragkr-91/Web-Development.git
 ```
 
-2. Navigate to the project folder:
+### 2. Navigate to the Project Folder
 
 ```bash
 cd Web-Development/Scrimba
 ```
 
-3. Open `index.html` in your browser.
+### 3. Run the Project
 
-### Using VS Code
+Open `index.html` in your preferred web browser.
 
-1. Open the project folder in Visual Studio Code.
-2. Install the Live Server extension.
+Alternatively, use Visual Studio Code with the Live Server extension.
+
+1. Open the project folder in VS Code.
+2. Install Live Server.
 3. Right-click `index.html`.
 4. Select **Open with Live Server**.
 
 ## ✏️ Customization
 
-Edit `index.html` to update:
-
-- Name and contact information
-- Technical skills
-- Education
-- Work experience
-- Social media links
-- Colors and styling
+You can edit `index.html` to update your personal details, skills, education, experience, social links, and styling.
 
 ## 👨‍💻 Author
 
 **Anurag Kumar**
 
+- GitHub: [anuragkr-91](https://github.com/anuragkr-91)
 - LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yourname)
-- GitHub: [GitHub Profile](https://github.com/anuragkr-91)
 
 ---
 
