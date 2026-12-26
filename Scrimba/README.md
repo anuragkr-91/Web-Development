@@ -2,9 +2,9 @@
 
 A personal resume website built using **HTML5 and CSS3** to showcase personal information, technical skills, education, and professional experience.
 
-# Web-Development
+## Project URL
 
-Project URL: https://roadmap.sh/projects/single-page-cv
+https://roadmap.sh/projects/single-page-cv
 
 **GitHub Project:** [Personal Resume Website](https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba)
 
@@ -27,8 +27,7 @@ Project URL: https://roadmap.sh/projects/single-page-cv
 
 ```text
 Scrimba/
-├── index.html
-├── screenshot.png
+├── Single_Page_CV.html
 └── README.md
 ```
 
@@ -48,18 +47,18 @@ cd Web-Development/Scrimba
 
 ### 3. Open the project
 
-Open `index.html` in your preferred web browser.
+Open `Single_Page_CV.html` in your preferred web browser.
 
 Alternatively, to use Visual Studio Code:
 
 1. Open the `Scrimba` project folder in Visual Studio Code.
 2. Install the **Live Server** extension, if it is not already installed.
-3. Right-click `index.html`.
+3. Right-click `Single_Page_CV.html`.
 4. Select **Open with Live Server**.
 
 ## Customization
 
-Edit `index.html` and the associated CSS to:
+Edit `Single_Page_CV.html` to:
 
 - Update personal information.
 - Modify technical skills.
@@ -72,7 +71,6 @@ Edit `index.html` and the associated CSS to:
 **Anurag Kumar**
 
 - GitHub: [anuragkr-91](https://github.com/anuragkr-91)
-- LinkedIn: Replace this line with your LinkedIn profile URL.
 
 ---
 
