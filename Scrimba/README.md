@@ -4,7 +4,7 @@ A personal resume website built using **HTML5 and CSS3** to showcase personal in
 
 ## Project URL
 
-https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba
+https://roadmap.sh/projects/single-page-cv
 
 **GitHub Project:** [Personal Resume Website](https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba)
 
