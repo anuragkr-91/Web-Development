@@ -4,6 +4,8 @@ A personal portfolio website created using **HTML5 and CSS3** as part of my Scri
 
 ## 🌐 Project Page
 
+Project URL: https://roadmap.sh/projects/basic-html-website
+
 [View HTML Website – Source Code](https://github.com/anuragkr-91/Web-Development/blob/main/Scrimba/HTML_Website.html)
 
 [View Project Repository](https://github.com/anuragkr-91/Web-Development/tree/main/Scrimba)
@@ -81,6 +83,10 @@ Scrimba/
 - Add functional navigation links.
 - Improve accessibility.
 
+## 🗂️ Other Projects
+
+- Single-Page CV: https://roadmap.sh/projects/single-page-cv
+
 ## 👨‍💻 Author
 
 **Anurag Kumar**
@@ -91,4 +97,3 @@ Scrimba/
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
-
