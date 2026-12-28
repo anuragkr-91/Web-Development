@@ -1,0 +1,128 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  align-items: center;
+}
+nav ul li:not(:last-child)::after {
+  content: "/";
+  margin-left: 10px;
+}
+
+.hero {
+  padding: 80px 20px 80px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: gray;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1.2fr;
+}
+.projects {
+  border: 1px solid black;
+}
+.projects h2 {
+  padding: 10px 20px;
+}
+.projects ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.projects li {
+  padding: 15px 20px;
+  border-top: 1px solid black;
+}
+
+.experience {
+  border: 1px solid black;
+}
+
+.experience h2 {
+  padding: 10px 20px;
+}
+
+.experience article {
+  padding: 10px 20px;
+  border-bottom: 1px solid black;
+}
+
+.experience article a {
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.education {
+  border: 1px solid black;
+  padding: 10px 20px;
+}
+
+.education h2 {
+  margin-bottom: 15px;
+}
+
+.education ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.education li::before {
+  content: "- ";
+}
+.reviews {
+  padding: 20px 40px;
+}
+
+.review-cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 25px;
+}
+
+.review {
+  border: 2px solid black;
+  border-radius: 40px;
+  padding: 20px;
+  flex: 1;
+  margin: 10px;
+}
+
+.review blockquote {
+  margin: 10px 0;
+}
+
+.review figcaption {
+  color: gray;
+  margin-top: 20px;
+}
+footer {
+  text-align: center;
+  padding: 100px 20px 40px;
+}
+
+footer p {
+  font-size: 22px;
+  font-weight: bold;
+}
+footer {
+  padding: 100px 20px 40px;
+}
+hr {
+  border: none;
+  border-top: 3px solid black;
+}
